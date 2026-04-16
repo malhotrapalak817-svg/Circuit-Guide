@@ -1,0 +1,10 @@
+Project,Resistor,Capacitor,LED,Ultrasonic Sensor,Servo Motor,LM386 IC,LDR,Transistor,Battery,Microcontroller,Microphone
+Voice-Band Amp,1,1,0,0,0,1,0,0,1,0,1
+Smart Door,0,0,1,1,1,0,0,0,1,1,0
+LDR Light Sensor,1,0,1,0,0,0,1,0,1,0,0
+Water Level,1,1,1,0,0,0,0,0,1,0,0
+Transistor Switch,1,0,1,0,0,0,0,1,1,0,0
+Automatic street light,1,0,0,0,0,0,1,1,1,0,0
+Clap Switch Circuit,1,0,1,0,0,0,0,0,0,1,1
+Motion Detector,1,0,1,0,0,0,0,0,1,0,0
+Traffic Light System,1,0,1,0,0,0,0,0,0,1,0
